@@ -1,0 +1,273 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #020704;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* القائمة */
+
+.navbar {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(2, 10, 5, 0.95);
+    border-bottom: 1px solid #12351c;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #39ff65;
+}
+
+.nav-link {
+    color: #b5ffc3;
+    text-decoration: none;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    min-height: 620px;
+    padding: 70px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            180deg,
+            #061b0d 0%,
+            #031008 45%,
+            #020704 100%
+        );
+}
+
+.glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #18ff53;
+    opacity: 0.12;
+    filter: blur(150px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.brand-logo {
+    width: 210px;
+    height: 210px;
+    object-fit: contain;
+    border-radius: 20px;
+    position: relative;
+    filter: drop-shadow(0 0 22px #22ff6570);
+    margin-bottom: 25px;
+}
+
+.tag, .section-tag {
+    color: #3cff70;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #39ff65;
+    text-shadow: 0 0 25px #24ff6655;
+}
+
+.hero p {
+    color: #a9c8af;
+    line-height: 2;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    padding: 15px 35px;
+    background: linear-gradient(100deg, #aaffb5, #18c94d, #08762c);
+    color: #031008;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #20ff5b55;
+}
+
+/* قسم التواصل */
+
+.contact {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(
+        180deg,
+        #020704,
+        #06180b,
+        #020704
+    );
+}
+
+.contact h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.contact > p {
+    color: #9db5a2;
+    margin-bottom: 35px;
+}
+
+.social-links {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    text-align: right;
+    text-decoration: none;
+    color: white;
+    background: #0b1b10;
+    border: 1px solid #194b28;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.social-card:hover {
+    border-color: #39ff65;
+    background: #102b17;
+    transform: translateX(-5px);
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #173c21;
+    color: #42ff70;
+    font-size: 25px;
+}
+
+.social-card strong,
+.social-card small {
+    display: block;
+}
+
+.social-card small {
+    color: #8fac96;
+    margin-top: 6px;
+}
+
+.arrow {
+    margin-right: auto;
+    color: #43ff70;
+    font-size: 22px;
+}
+
+.copy-btn {
+    margin-right: auto;
+    padding: 9px 16px;
+    border: 1px solid #39ff65;
+    border-radius: 7px;
+    background: #153c21;
+    color: #7dff9b;
+    cursor: pointer;
+}
+
+.copy-message {
+    color: #47ff76;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* أسفل الموقع */
+
+footer {
+    min-height: 85px;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #010402;
+    border-top: 1px solid #15321c;
+    color: #8da594;
+    font-size: 13px;
+}
+
+footer strong {
+    color: #44ff70;
+}
+
+.footer-left {
+    text-align: left;
+}
+
+.footer-right {
+    color: #607b66;
+}
+
+/* الجوال */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .hero {
+        min-height: 560px;
+    }
+
+    .brand-logo {
+        width: 180px;
+        height: 180px;
+    }
+
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    footer {
+        padding: 25px 5%;
+    }
+}
+
